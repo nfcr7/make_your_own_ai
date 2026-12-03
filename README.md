@@ -1,6 +1,14 @@
 <div align="center">
 
-# 🧞 GENIE — Make Your Own AI
+<img src="https://media.giphy.com/media/fPhH9C7G27VYI/giphy.gif" width="480" alt="Genie GIF" />
+
+<sub><a href="https://giphy.com/gifs/disney-film-aladdin-fPhH9C7G27VYI">via GIPHY</a></sub>
+
+<br /><br />
+
+<img src="assets/genie-logo.svg" width="160" alt="Genie logo" />
+
+# GENIE — Make Your Own AI
 
 ### *Three wishes? Nah. Unlimited.*
 
@@ -34,6 +42,8 @@ make_your_own_ai/
 ├── app.py             # 🧞 The Genie chat app (Streamlit)
 ├── test_ollama.py     # 🔌 Quick test to check Ollama + the model work
 ├── requirements.txt   # 📦 Python dependencies
+├── assets/
+│   └── genie-logo.svg # 🎨 Genie logo
 ├── __init__.py
 └── README.md
 ```

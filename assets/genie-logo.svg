@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512" viewBox="0 0 512 512"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Geometric Genie Emblem</title>
+  <desc id="desc">
+    A blue genie with a golden turban and flowing tail inside a dark circular badge.
+  </desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#192844"/>
+      <stop offset="1" stop-color="#0B1224"/>
+    </linearGradient>
+    <linearGradient id="genie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5DE5ED"/>
+      <stop offset="1" stop-color="#328BCF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE5A0"/>
+      <stop offset="1" stop-color="#E9B44F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circular frame -->
+  <circle cx="256" cy="256" r="240" fill="#E9B44F"/>
+  <circle cx="256" cy="256" r="230" fill="url(#background)"/>
+  <circle cx="256" cy="256" r="210"
+          fill="none" stroke="#304563" stroke-width="2"/>
+
+  <!-- Floating sparks -->
+  <g fill="url(#gold)">
+    <path d="M120 165 126 181 142 187 126 193 120 209 114 193 98 187 114 181Z"/>
+    <path d="M392 238 397 251 410 256 397 261 392 274 387 261 374 256 387 251Z"/>
+    <circle cx="366" cy="145" r="5"/>
+    <circle cx="140" cy="318" r="4"/>
+  </g>
+
+  <!-- Flowing spirit tail -->
+  <path d="M206 298H306
+           C304 335 284 353 255 368
+           C231 381 235 400 261 403
+           C286 406 306 390 315 375
+           C313 414 282 440 244 433
+           C194 424 182 388 203 357
+           C215 339 219 319 206 298Z"
+        fill="url(#genie)"/>
+  <path d="M306 298
+           C304 335 284 353 255 368
+           C231 381 235 400 261 403
+           C228 409 210 390 225 367
+           C245 338 264 325 265 298Z"
+        fill="#267BB9"/>
+
+  <!-- Broad shoulders and torso -->
+  <path d="M218 222 256 238 294 222
+           338 242 365 290 330 314
+           305 282 293 328H219
+           L207 282 182 314 147 290 174 242Z"
+        fill="url(#genie)"/>
+  <path d="M218 222 256 238 294 222
+           282 253H230Z"
+        fill="#267BB9"/>
+
+  <!-- Folded arms -->
+  <path d="M174 260 226 282 307 269
+           316 294 224 313 161 285Z"
+        fill="#2991C6"/>
+  <path d="M338 260 286 282 205 269
+           196 294 288 313 351 285Z"
+        fill="#70E8EC"/>
+  <path d="M204 269 219 272 211 298 196 294Z"
+        fill="url(#gold)"/>
+  <path d="M303 270 316 294 302 297 290 273Z"
+        fill="url(#gold)"/>
+
+  <!-- Ears and face -->
+  <path d="M206 165 183 155 192 191 212 199Z"
+        fill="#35ACD6"/>
+  <path d="M306 165 329 155 320 191 300 199Z"
+        fill="#35ACD6"/>
+  <path d="M207 142H305V190
+           L289 216 256 237 223 216 207 190Z"
+        fill="url(#genie)"/>
+  <path d="M256 149H305V190L289 216 256 237Z"
+        fill="#2996C8" opacity=".45"/>
+
+  <!-- Turban -->
+  <path d="M200 151 207 121 232 98H280
+           L305 121 312 151 284 163H228Z"
+        fill="url(#gold)"/>
+  <path d="M207 121 256 143 305 121
+           284 153H228Z"
+        fill="#CC9438"/>
+  <path d="M256 123 271 143 256 163 241 143Z"
+        fill="#17314C"/>
+  <path d="M256 132 264 143 256 154 248 143Z"
+        fill="#63E5EC"/>
+
+  <!-- Calm, confident expression -->
+  <g fill="#10243B">
+    <path d="M220 174 242 179 239 185 221 181Z"/>
+    <path d="M292 174 270 179 273 185 291 181Z"/>
+    <path d="M244 207H268L256 218Z"/>
+    <path d="M244 226 256 232 268 226 256 248Z"/>
+  </g>
+  <path d="M256 183 250 199H261"
+        fill="none" stroke="#216D9E" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Gold earring -->
+  <circle cx="318" cy="195" r="9"
+          fill="none" stroke="#F3C86B" stroke-width="5"/>
+</svg>
